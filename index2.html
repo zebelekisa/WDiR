@@ -1,66 +1,88 @@
 <!DOCTYPE html>
 <html>
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="1.css">
     <title>Опрос</title>
-    <style>
-        p {
-            text-align: justify;
-            color: darkblue;
-        }
-
-        h2 {
-            background-color: aquamarine;
-            color: darkslategray;
-        }
-
-        body {
-            background-color: beige;
-        }
-
-        label {
-            color: blue;
-        }
-    </style>
 </head>
-
 <body>
-    <!-- Контейнер 1: меню -->
-    <div class="menu">
-        <h3>Ссылки</h3>
-        <ul>
-            <li><a href="index1.html">Главная</a></li>
-            <li><a href="index3.html">Интересные факты</a></li>
-            <li><a href="index2.html">Пройти опрос</a></li>
-            <li><a href="https://vk.com/id595855748">Вконтакте</a></li>
-            <li><a href="https://t.me/Isa_Sev_Zebelek">Телеграм</a></li>
-        </ul>
-    </div>
-    <!-- Контейнер 2: контент -->
-    <div class="content">
-        <p>Какие предметы вам нравятся?</p>
-        <input type="checkbox" id="n1">
-        <label for="n1">Математика</label><br>
-        <input type="checkbox" id="n2">
-        <label for="n2">Русский язык</label><br>
-        <input type="checkbox" id="n3">
-        <label for="n3">Физкультура</label><br>
-        <input type="checkbox" id="n4">
-        <label for="n4">Информатика</label>
+    <div class="wrapper">
+        <div class="menu">
+            <h3>Ссылки</h3>
+            <ul>
+                <li><a href="index1.html">Главная</a></li>
+                <li><a href="about.html">О сайте</a></li>
+                <li><a href="index3.html">Интересные факты</a></li>
+                <li><a href="index2.html">Пройти опрос</a></li>
+                <li><a href="https://github.com/zebelekisa" target="_blank">Мой GitHub</a></li>
+                <li><a href="https://vk.com/id595855748">Вконтакте</a></li>
+                <li><a href="https://t.me/Isa_Sev_Zebelek">Телеграм</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle-btn">🌙 Тёмная тема</button>
+        </div>
 
-        <p>Какие направления вас интересуют?</p>
-        <input type="checkbox" id="k1">
-        <label for="k1">Гуманитарные</label><br>
-        <input type="checkbox" id="k2">
-        <label for="k2">Технические</label><br>
-        <input type="checkbox" id="k3">
-        <label for="k3">Естественно-научные</label><br>
-        <input type="checkbox" id="k4">
-        <label for="k4">Спортивные</label>
+        <div class="content">
+            <h1>Опрос для IT-энтузиастов</h1>
+            <p>Помогите сделать этот блог лучше! Ответьте на несколько вопросов о вашем опыте в программировании.</p>
+
+            <form id="surveyForm">
+                <div class="question-block">
+                    <p><b>1. Какие языки программирования вы изучаете или используете?</b></p>
+                    <input type="checkbox" id="n1" name="lang" value="Python"><label for="n1">Python</label><br>
+                    <input type="checkbox" id="n2" name="lang" value="C/C++"><label for="n2">C / C++</label><br>
+                    <input type="checkbox" id="n3" name="lang" value="JavaScript"><label for="n3">JavaScript</label><br>
+                    <input type="checkbox" id="n4" name="lang" value="Java/C#"><label for="n4">Java / C#</label>
+                </div>
+
+                <div class="question-block">
+                    <p><b>2. Какие направления в IT вам наиболее интересны?</b></p>
+                    <input type="checkbox" id="k1" name="direction" value="Web"><label for="k1">Веб-разработка</label><br>
+                    <input type="checkbox" id="k2" name="direction" value="AI/Data"><label for="k2">Искусственный интеллект и Data Science</label><br>
+                    <input type="checkbox" id="k3" name="direction" value="Cybersecurity"><label for="k3">Кибербезопасность</label><br>
+                    <input type="checkbox" id="k4" name="direction" value="GameDev"><label for="k4">Разработка игр (GameDev)</label>
+                </div>
+
+                <div class="question-block">
+                    <p><b>3. Откуда вы чаще всего узнаете новое о программировании?</b></p>
+                    <input type="checkbox" id="s1" name="source" value="University"><label for="s1">Университет / Курсы</label><br>
+                    <input type="checkbox" id="s2" name="source" value="YouTube"><label for="s2">YouTube / Видеокурсы</label><br>
+                    <input type="checkbox" id="s3" name="source" value="Books"><label for="s3">Книги и документация</label><br>
+                    <input type="checkbox" id="s4" name="source" value="Practice"><label for="s4">Собственная практика и проекты</label>
+                </div>
+
+                <div class="question-block">
+                    <p><b>4. Сколько времени в день вы уделяете программированию?</b></p>
+                    <input type="radio" id="t1" name="time" value="<1"><label for="t1">Меньше 1 часа</label><br>
+                    <input type="radio" id="t2" name="time" value="1-3"><label for="t2">1–3 часа</label><br>
+                    <input type="radio" id="t3" name="time" value="3-5"><label for="t3">3–5 часов</label><br>
+                    <input type="radio" id="t4" name="time" value=">5"><label for="t4">Более 5 часов</label>
+                </div>
+
+                <div class="question-block">
+                    <p><b>5. Кем вы хотите стать в будущем?</b></p>
+                    <input type="radio" id="p1" name="profession" value="Backend"><label for="p1">Backend-разработчик</label><br>
+                    <input type="radio" id="p2" name="profession" value="Frontend"><label for="p2">Frontend-разработчик</label><br>
+                    <input type="radio" id="p3" name="profession" value="DataScientist"><label for="p3">Data Scientist / ML-инженер</label><br>
+                    <input type="radio" id="p4" name="profession" value="DevOps"><label for="p4">DevOps / Системный администратор</label>
+                </div>
+
+                <button type="button" class="submit-btn" onclick="sendSurvey()">Отправить ответы</button>
+            </form>
+        </div>
     </div>
+    <!-- Простой скрипт для имитации отправки -->
+    <script>
+        function sendSurvey() {
+            // В будущем здесь будет код для отправки данных на сервер (fetch / AJAX)
+            // Пока просто показываем сообщение об успехе
+            alert("Спасибо! Ваши ответы успешно отправлены. (Бэкенд скоро появится!)");
+            
+            // Очищаем форму после "отправки"
+            document.getElementById("surveyForm").reset();
+        }
+    </script>
+    
+    <script src="script.js"></script>
 </body>
-
 </html>
